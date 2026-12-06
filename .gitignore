@@ -1,0 +1,23 @@
+# Model files (downloaded with download_models.py)
+Models/
+
+# Screenshots saved by the app
+screenshot_*.png
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDEs and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
